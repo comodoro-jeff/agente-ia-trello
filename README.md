@@ -35,17 +35,21 @@ A solução utiliza Python, Google ADK e o modelo Gemini para interpretar solici
 
 ```text
 agente-ia-trello/
-│
-├── agente/
-│   ├── __init__.py
-│   ├── agente.py
-│   ├── configuracoes.py
-│   └── ferramentas.py
-│
-├── .env.exemplo
-├── .gitignore
-├── main.py
-├── requirements.txt
+|
+├── agente-ia-trello/
+│     |
+|     ├── agente/
+│     |     |
+│     |     ├── agente.py
+│     |     ├── configuracoes.py
+│     |     ├── ferramentas.py
+|     |     └── __init__.py
+│     |
+|     ├── main.py
+|     ├── requirements.txt
+|     ├── .env.exemplo
+|     └── .gitignore
+|
 └── README.md
 ```
 

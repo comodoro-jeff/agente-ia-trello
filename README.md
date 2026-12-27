@@ -1,14 +1,12 @@
-# 🤖 Agente de IA para Gerenciamento de Tarefas no Trello
+# Agente de IA do Trello - Agente de IA para Gerenciamento de Tarefas no Trello
 
-**Python • Inteligência Artificial • Agentes de IA • Google ADK • Gemini • Integração com APIs**
-
-Projeto desenvolvido como parte de um desafio da DIO, com o objetivo de construir um agente inteligente capaz de gerenciar tarefas em um quadro Trello por meio de interações em linguagem natural.
+Projeto desenvolvido como parte de um desafio, com o objetivo de construir um agente inteligente capaz de gerenciar tarefas em um quadro Trello por meio de interações em linguagem natural.
 
 A solução utiliza Python, Google ADK e o modelo Gemini para interpretar solicitações do usuário e executar operações diretamente no Trello, automatizando a criação, consulta, atualização e remoção de tarefas.
 
 ---
 
-## 🎯 Funcionalidades
+## Funcionalidades
 
 - **Criação de tarefas:** cria cards no Trello com título, descrição e data de vencimento.
 - **Consulta de tarefas:** lista as tarefas cadastradas e permite consultar tarefas por status.
@@ -21,14 +19,14 @@ A solução utiliza Python, Google ADK e o modelo Gemini para interpretar solici
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
-- **Python:** linguagem utilizada no desenvolvimento da aplicação.
-- **Google ADK:** framework para construção e execução do agente de IA.
-- **Google Gemini:** modelo de linguagem responsável pela interpretação das solicitações.
-- **Py-Trello:** biblioteca utilizada para integração com a API do Trello.
-- **Python-dotenv:** gerenciamento das variáveis de ambiente e credenciais.
-
+- **Python**
+- **Google ADK** 
+- **Google Gemini** 
+- **Py-Trello** 
+- **Python-dotenv**
+  
 ---
 
 ## Estrutura do Projeto
@@ -64,7 +62,7 @@ agente-ia-trello/
 
 ---
 
-## ⚙️ Instalação e Configuração
+## Instalação e Configuração
 
 ### 1. Pré-requisitos
 
@@ -114,7 +112,7 @@ As credenciais são carregadas automaticamente pelo `python-dotenv`.
 
 ---
 
-## ▶️ Execução
+## Execução
 
 Na raiz do projeto, execute:
 
@@ -132,7 +130,7 @@ sair
 
 ---
 
-## 💬 Exemplos de Interação
+## Exemplos de Interação
 
 **Criação de tarefas**
 
@@ -164,15 +162,3 @@ Você: Mova a tarefa de estudar Python para Concluído.
 ```text
 Você: Quero remover a tarefa de estudar Python.
 ```
-
----
-
-## 📚 Principais Conceitos
-
-Agentes de Inteligência Artificial, Large Language Models (LLMs), Google ADK, Engenharia de Prompt, Integração com APIs REST, Automação de Processos, Python, Gerenciamento de Variáveis de Ambiente e Manipulação de Dados.
-
----
-
-## 🎓 Contexto do Projeto
-
-Projeto desenvolvido como parte de um desafio prático da DIO, explorando a construção de agentes de IA capazes de interagir com serviços externos e executar tarefas a partir de instruções em linguagem natural.

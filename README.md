@@ -31,7 +31,7 @@ A solução utiliza Python, Google ADK e o modelo Gemini para interpretar solici
 
 ---
 
-## 🏗️ Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 agente-ia-trello/
@@ -40,10 +40,10 @@ agente-ia-trello/
 │     |
 |     ├── agente/
 │     |     |
+|     |     ├── __init__.py
 │     |     ├── agente.py
 │     |     ├── configuracoes.py
-│     |     ├── ferramentas.py
-|     |     └── __init__.py
+│     |     └── ferramentas.py     
 │     |
 |     ├── main.py
 |     ├── requirements.txt
